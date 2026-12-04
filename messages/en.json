@@ -8,7 +8,7 @@
     "more": "See the igloos",
     "menu": "Igloo menu",
     "close": "Close",
-    "imageAlt": "Two transparent igloos with string lights, set tables and sheepskins on the Oostkade terrace, with the text Iglo Experience"
+    "imageAlt": "Guests at the table in a lit transparent igloo on the Oostkade terrace, next to a small tree full of fairy lights"
   },
   "Iglo": {
     "title": "Dine in an igloo",
@@ -16,7 +16,7 @@
     "metaDescription": "This winter, dine at Oostkade in a heated igloo on the harbour of Oud-Beijerland. Sharing brunch or dinner for 2 to 8 people, from 1 December.",
     "reserveCta": "Book your igloo",
     "mailCta": "Email us",
-    "imageAlt": "Two transparent igloos with string lights, set tables and sheepskins on the Oostkade terrace, with the text Iglo Experience",
+    "imageAlt": "Guests at the table in a lit transparent igloo on the Oostkade terrace, next to a small tree full of fairy lights",
     "intro": "This winter, four heated igloos are coming to our terrace. You sit at the table with your own group, under the lights and out of the wind. Perfect for an evening with friends, a family dinner or a meal with colleagues.",
     "formatTitle": "Brunch or dinner",
     "formatBody": "The sharing brunch starts between 12:00 and 15:00, the sharing dinner of four or five courses between 17:00 and 20:00. All dishes go in the middle of the table, so everyone gets to taste a bit of everything. At Christmas and on Valentine's Day we serve a special menu.",
@@ -47,8 +47,8 @@
     "glancePriceLabel": "Menu",
     "glancePrice": "From €47.50 p.p.",
     "brunchImageAlt": "Brioche with steak tartare and Parmesan on a white cake stand, next to a glass of white wine",
-    "dinner4ImageAlt": "Bowl of smoked beetroot, blackberries and fresh herbs, held above the table",
-    "dinner5ImageAlt": "Grilled prawns with a grilled lemon half on a platter",
+    "dinner4ImageAlt": "Bowl of burrata with smoked beetroot, blackberries and fresh herbs on the wooden table in the igloo",
+    "dinner5ImageAlt": "Indonesian Style Fries between plates of salmon and prawns on the igloo table, with a bottle of wine",
     "brunchTime": "Starts between 12:00 and 15:00",
     "dinnerTime": "Starts between 17:00 and 20:00",
     "savory": "Savoury",
@@ -62,8 +62,8 @@
     "extraFountain": "Chocolate fountain",
     "extraFountainDesc": "From 5 people",
     "extraFountainPrice": "€17.50 p.p.",
-    "facadeAlt": "Two transparent igloos with string lights on the terrace, in front of the brick Oostkade building at dusk",
-    "closeAlt": "Close view of two transparent igloos with set round tables, candlelight and sheepskins over the chairs",
+    "facadeAlt": "A group at the table in a lit igloo on the harbourside terrace, under a dark blue evening sky",
+    "closeAlt": "Four friends toasting with sparkling wine at a round table in the igloo, under baubles and fairy lights",
     "factDeposit": "We ask for a deposit of €20 p.p., which we deduct from your bill on the day itself.",
     "kerstNote": "At Christmas we serve our six-course Christmas menu in the igloos.",
     "kerstLink": "See the Christmas menu"

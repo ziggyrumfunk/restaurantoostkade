@@ -3,14 +3,15 @@
  * Dishes stay in Dutch in every language, like the regular menu.
  */
 
-export const IGLO_IMAGE = { url: '/iglo/oostkade-iglo-01.webp', width: 1600, height: 900 };
+/* Photos from the evening shoot in the igloos, 2 December 2026. */
+export const IGLO_IMAGE = { url: '/iglo/oostkade-iglo-avond-01.jpg', width: 2048, height: 1152 };
 
-/** The igloos in front of the building, and from close by. */
-export const IGLO_FACADE_IMAGE = '/iglo/oostkade-iglo-terras-01.webp';
-export const IGLO_CLOSE_IMAGE = { url: '/iglo/oostkade-iglo-terras-02.jpg', width: 1536, height: 1024 };
+/** An igloo with guests on the harbour side, and a toast at the table inside. */
+export const IGLO_FACADE_IMAGE = '/iglo/oostkade-iglo-avond-02.jpg';
+export const IGLO_CLOSE_IMAGE = { url: '/iglo/oostkade-iglo-avond-03.jpg', width: 2048, height: 1365 };
 
-/** A full shared table, behind the booking section. */
-export const IGLO_TABLE_SPREAD = '/menu-juli/oostkade-menu-juli-07.jpg';
+/** The main courses on an igloo table, behind the booking section. */
+export const IGLO_TABLE_SPREAD = '/iglo/oostkade-iglo-avond-06.jpg';
 
 /** First day the igloos can be booked: the widget opens on this date. */
 export const IGLO_FIRST_DAY = '2026-12-01';
@@ -65,7 +66,7 @@ export const IGLO_MENUS: IgloMenu[] = [
   {
     id: 'dinner4',
     time: 'dinnerTime',
-    image: '/menu-juli/oostkade-menu-juli-06.jpg',
+    image: '/iglo/oostkade-iglo-avond-04.jpg',
     groups: [
       {
         course: 1,
@@ -106,7 +107,7 @@ export const IGLO_MENUS: IgloMenu[] = [
   {
     id: 'dinner5',
     time: 'dinnerTime',
-    image: '/menu-juli/oostkade-menu-juli-03.jpg',
+    image: '/iglo/oostkade-iglo-avond-05.jpg',
     groups: [
       {
         course: 1,

@@ -1,6 +1,5 @@
-/* Opening image, full width. The lettering is baked into the visual and spans
-   the middle 61% of its width at half height, so crops stay centred and never
-   go narrower than 5:4. */
+/* Opening image, full width: a 16:9 photo of the lit igloo with the tree of
+   lights on its right. */
 .hero {
   position: relative;
   overflow: hidden;
@@ -113,8 +112,6 @@
 .facade img {
   height: 100%;
   object-fit: cover;
-  /* Keeps the igloos in frame and loses some of the empty pavement. */
-  object-position: 50% 48%;
 }
 .closeWrap {
   margin-top: clamp(1.5rem, 3vw, 2.5rem);
@@ -417,11 +414,12 @@
 }
 
 @media (max-width: 760px) {
-  /* 5:4 keeps all of the lettering in frame. */
+  /* 5:4 on phones, shifted right so the tree of lights stays in frame. */
   .heroImg {
     height: auto;
     min-height: 0;
     aspect-ratio: 5 / 4;
+    object-position: 62% center;
   }
   .actions {
     width: 100%;

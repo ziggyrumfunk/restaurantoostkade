@@ -8,7 +8,7 @@
     "more": "Bekijk de iglo's",
     "menu": "Iglo-menu",
     "close": "Sluiten",
-    "imageAlt": "Twee doorzichtige iglo's met lichtjes, gedekte tafels en schapenvachten op het terras van Oostkade, met de tekst Iglo Experience"
+    "imageAlt": "Gasten aan tafel in een verlichte doorzichtige iglo op het terras van Oostkade, met een boompje vol lichtjes ernaast"
   },
   "Iglo": {
     "title": "Dineren in een iglo",
@@ -16,7 +16,7 @@
     "metaDescription": "Deze winter dineer je bij Oostkade in een verwarmde iglo aan de haven van Oud-Beijerland. Sharing brunch of diner voor 2 tot 8 personen, vanaf 1 december.",
     "reserveCta": "Reserveer je iglo",
     "mailCta": "Mail ons",
-    "imageAlt": "Twee doorzichtige iglo's met lichtjes, gedekte tafels en schapenvachten op het terras van Oostkade, met de tekst Iglo Experience",
+    "imageAlt": "Gasten aan tafel in een verlichte doorzichtige iglo op het terras van Oostkade, met een boompje vol lichtjes ernaast",
     "intro": "Deze winter staan er vier verwarmde iglo's op ons terras. Daar zit je met je eigen gezelschap aan tafel, onder de lichtjes en uit de wind. Ideaal voor een avond met vrienden, een familiediner of een etentje met collega's.",
     "formatTitle": "Brunch of diner",
     "formatBody": "De sharing brunch start tussen 12:00 en 15:00, het sharing diner van vier of vijf gangen tussen 17:00 en 20:00. Alle gerechten komen in het midden van de tafel, zodat iedereen van alles kan proeven. Met kerst en Valentijnsdag serveren we een speciaal menu.",
@@ -47,8 +47,8 @@
     "glancePriceLabel": "Menu",
     "glancePrice": "Vanaf €47,50 p.p.",
     "brunchImageAlt": "Brioche met steak tartare en Parmezaan op een witte etagère, naast een glas witte wijn",
-    "dinner4ImageAlt": "Kom met gerookte biet, bramen en verse kruiden, vastgehouden boven de tafel",
-    "dinner5ImageAlt": "Gegrilde gamba's met een gegrilde halve citroen op een schaal",
+    "dinner4ImageAlt": "Kom met burrata, gerookte biet, bramen en verse kruiden op de houten tafel in de iglo",
+    "dinner5ImageAlt": "Indonesian Style Fries tussen borden met zalm en gamba's op de tafel in de iglo, met een fles wijn erbij",
     "brunchTime": "Start tussen 12:00 en 15:00",
     "dinnerTime": "Start tussen 17:00 en 20:00",
     "savory": "Hartig",
@@ -62,8 +62,8 @@
     "extraFountain": "Chocoladefontein",
     "extraFountainDesc": "Vanaf 5 personen",
     "extraFountainPrice": "€17,50 p.p.",
-    "facadeAlt": "Twee doorzichtige iglo's met lichtjes op het terras, voor de bakstenen gevel van Oostkade in de schemering",
-    "closeAlt": "Twee doorzichtige iglo's van dichtbij, met gedekte ronde tafels, kaarslicht en schapenvachten over de stoelen",
+    "facadeAlt": "Gezelschap aan tafel in een verlichte iglo op het terras aan de haven, onder een donkerblauwe avondlucht",
+    "closeAlt": "Vier vriendinnen proosten met bubbels aan een ronde tafel in de iglo, onder kerstballen en lichtjes",
     "factDeposit": "We hanteren een aanbetaling van €20 p.p. Die brengen we op de dag zelf in mindering op de rekening.",
     "kerstNote": "Met kerst serveren we in de iglo's ons kerstmenu van zes gangen.",
     "kerstLink": "Bekijk het kerstmenu"
